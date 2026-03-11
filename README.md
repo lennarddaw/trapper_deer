@@ -1,7 +1,11 @@
 # TrapperAI Webcam – Echtzeit-Wildtiererkennung
 
+![TrapperAI in Aktion](screenshots/detection_20260311_103533.jpg)
+
 Erkennt **18 europäische Säugetiere** live per Laptop-Kamera mithilfe des
 [OSCF/TrapperAI-v02.2024](https://huggingface.co/OSCF/TrapperAI-v02.2024)-Modells (YOLOv8-m).
+
+> Gebaut fuer Thilo.
 
 ## Erkannte Arten
 
