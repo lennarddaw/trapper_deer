@@ -5,7 +5,7 @@
 Erkennt **18 europäische Säugetiere** live per Laptop-Kamera mithilfe des
 [OSCF/TrapperAI-v02.2024](https://huggingface.co/OSCF/TrapperAI-v02.2024)-Modells (YOLOv8-m).
 
-> Gebaut fuer Thilo.
+> Gebaut für Thilo.
 
 ## Erkannte Arten
 
